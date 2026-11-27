@@ -67,6 +67,3 @@ GameShelf is a desktop application for managing a video game collection.
    ```bash
    python main.py
    ```
-
-## Author
-Created as an educational project.
